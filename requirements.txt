@@ -1,0 +1,5 @@
+pandas
+pymongo
+pyarrow
+fastparquet
+certifi
